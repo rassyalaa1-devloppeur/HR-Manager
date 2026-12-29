@@ -1,0 +1,53 @@
+
+# Symfony
+/backend/vendor/
+/backend/var/
+/backend/.env
+/backend/.env.local
+/backend/config/jwt/private.pem
+
+# React
+/frontend/node_modules/
+/frontend/build/
+/frontend/.env
+/frontend/.env.local
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# Windows
+Thumbs.db
+.DS_Store
+
+
+# Symfony environment
+/backend/.env
+/backend/.env.*
+!/backend/.env.example
+
+# JWT private key
+/backend/config/jwt/private.pem
+
+# Symfony generated files
+/backend/vendor/
+/backend/var/
+
+# Temporary and test files
+/backend/.rnd
+/backend/test-openssl.php
+
+# Employee documents
+/backend/public/uploads/documents/*
+!/backend/public/uploads/documents/.gitkeep
+
+# React
+/frontend/node_modules/
+/frontend/build/
+/frontend/.env
+/frontend/.env.*
+
+/frontend-git-backup/
